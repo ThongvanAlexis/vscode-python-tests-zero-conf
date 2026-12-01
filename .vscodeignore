@@ -1,0 +1,5 @@
+**
+!dist/extension.js
+!python/*.py
+!package.json
+!README.md

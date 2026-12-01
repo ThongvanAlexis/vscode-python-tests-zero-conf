@@ -1,0 +1,7 @@
+node_modules/
+dist/
+coverage/
+*.vsix
+.vscode-test/
+dist-test/
+__pycache__/
