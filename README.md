@@ -27,7 +27,7 @@ Then, in VS Code: `Ctrl+Shift+P`, **Developer: Reload Window**.
 - **Install an already built package**:
   `code --install-extension python-tests-zero-config.vsix --force`.
 - **Update** after a code change: run `npm run install-local` again.
-- **Uninstall**: `code --uninstall-extension local.python-tests-zero-config`.
+- **Uninstall**: `code --uninstall-extension ThongvanAlexis.python-tests-zero-config`.
 
 ## Use
 

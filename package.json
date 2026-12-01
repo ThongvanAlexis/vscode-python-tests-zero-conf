@@ -3,7 +3,7 @@
   "displayName": "Python Tests, Zero Config (PyCharm style)",
   "description": "Finds and runs the pytest and unittest tests of every folder of the workspace, like PyCharm: no setting to write, no file written in the projects.",
   "version": "0.1.0",
-  "publisher": "local",
+  "publisher": "ThongvanAlexis",
   "private": true,
   "engines": {
     "vscode": "^1.109.0"

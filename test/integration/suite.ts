@@ -552,7 +552,9 @@ function acceptanceChecks(env: Env, statusBefore: Map<string, string>): Check[] 
 }
 
 export async function run(): Promise<void> {
-  const extension = vscode.extensions.getExtension<PythonTestsApi>('local.python-tests-zero-config');
+  const extension = vscode.extensions.all.find((e) => e.packageJSON.name === 'python-tests-zero-config') as
+    | vscode.Extension<PythonTestsApi>
+    | undefined;
   assert.ok(extension, 'extension not loaded');
   // Taken by runTest.ts before VS Code started.
   const statusFile = process.env['PTZC_GIT_STATUS'];

@@ -53,7 +53,7 @@ réglage change. Le clic droit **Run Tests** de l'explorateur est celui de VS Co
 ## Choix
 
 - **Aucun fichier dans les projets.** Les rapports et les sélections vont dans
-  `globalStorage/local.python-tests-zero-config/reports/` et sont effacés après chaque processus.
+  `globalStorage/thongvanalexis.python-tests-zero-config/reports/` et sont effacés après chaque processus.
   Ceux d'une session interrompue sont effacés au démarrage suivant (plus d'un jour). Les caches
   ordinaires des outils (`__pycache__`, `.pytest_cache`) restent, comme avec PyCharm.
 - **Aucune option qui contredise le projet.** pytest lit sa configuration. Seules options ajoutées :
