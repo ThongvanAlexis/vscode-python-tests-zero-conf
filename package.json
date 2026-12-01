@@ -4,6 +4,14 @@
   "description": "Finds and runs the pytest and unittest tests of every folder of the workspace, like PyCharm: no setting to write, no file written in the projects.",
   "version": "0.1.0",
   "publisher": "ThongvanAlexis",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ThongvanAlexis/vscode-python-tests-zero-conf.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ThongvanAlexis/vscode-python-tests-zero-conf/issues"
+  },
+  "homepage": "https://github.com/ThongvanAlexis/vscode-python-tests-zero-conf#readme",
   "private": true,
   "engines": {
     "vscode": "^1.109.0"
@@ -59,7 +67,7 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "check": "npm run typecheck && npm run test",
-    "package": "npm run check && node esbuild.mjs --production && vsce package --no-dependencies --skip-license --allow-missing-repository --out python-tests-zero-config.vsix",
+    "package": "npm run check && node esbuild.mjs --production && vsce package --no-dependencies --skip-license --out python-tests-zero-config.vsix",
     "install-local": "npm run package && code --install-extension python-tests-zero-config.vsix --force",
     "test:integration": "node esbuild.mjs && node esbuild.mjs --tests && node dist-test/runTest.js"
   },
