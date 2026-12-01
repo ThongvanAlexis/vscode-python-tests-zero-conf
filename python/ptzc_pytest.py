@@ -1,4 +1,4 @@
-"""pytest plugin of the Python Tests (zero config) VS Code extension.
+"""pytest plugin of the Python Tests (zero conf) VS Code extension.
 
 Loaded with ``-p ptzc_pytest`` (this folder is put on PYTHONPATH). It changes nothing in how pytest
 reads the project: it only writes, one JSON object per line, what was collected and how each test

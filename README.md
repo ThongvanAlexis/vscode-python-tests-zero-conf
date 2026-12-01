@@ -1,4 +1,4 @@
-# Python Tests, Zero Config, for VS Code
+# Python Tests, Zero Conf, for VS Code
 
 The Python tests of every folder of the workspace, in VS Code's native **Testing** view, the way
 PyCharm does it: open the workspace, the tests are there, run them. No setting to write, and the
@@ -19,15 +19,15 @@ required. The Python Debugger (`ms-python.debugpy`) is needed for **Debug**.
 ```powershell
 cd C:\claude_checkouts\python-tests-zero-config
 npm install            # once: fetches the build tools
-npm run install-local  # checks, builds, creates python-tests-zero-config.vsix and installs it in VS Code
+npm run install-local  # checks, builds, creates python-tests-zero-conf.vsix and installs it in VS Code
 ```
 
 Then, in VS Code: `Ctrl+Shift+P`, **Developer: Reload Window**.
 
 - **Install an already built package**:
-  `code --install-extension python-tests-zero-config.vsix --force`.
+  `code --install-extension python-tests-zero-conf.vsix --force`.
 - **Update** after a code change: run `npm run install-local` again.
-- **Uninstall**: `code --uninstall-extension ThongvanAlexis.python-tests-zero-config`.
+- **Uninstall**: `code --uninstall-extension ThongvanAlexis.python-tests-zero-conf`.
 
 ## Use
 

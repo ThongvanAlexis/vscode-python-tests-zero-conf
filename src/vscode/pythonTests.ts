@@ -20,7 +20,7 @@ interface Binding {
  */
 export class PythonTests implements vscode.Disposable {
   // Not just "Python Tests": the Python extension's own controller has that name.
-  readonly controller = vscode.tests.createTestController('pythonTestsZeroConfig', 'Python Tests (zero config)');
+  readonly controller = vscode.tests.createTestController('pythonTestsZeroConfig', 'Python Tests (zero conf)');
   readonly runProfile: vscode.TestRunProfile;
   /** Present while the Python Debugger extension (ms-python.debugpy) is installed. */
   debugProfile: vscode.TestRunProfile | undefined;

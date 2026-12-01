@@ -1,4 +1,4 @@
-"""unittest discovery and runner of the Python Tests (zero config) VS Code extension.
+"""unittest discovery and runner of the Python Tests (zero conf) VS Code extension.
 
     python ptzc_unittest.py discover --project <root> --import-root <dir> --selection <json file>
     python ptzc_unittest.py run      --project <root> --import-root <dir> --selection <json file>

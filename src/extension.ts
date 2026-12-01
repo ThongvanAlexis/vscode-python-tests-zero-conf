@@ -13,11 +13,11 @@ export interface PythonTestsApi {
 const DAY_MS = 24 * 60 * 60 * 1000;
 
 export function activate(context: vscode.ExtensionContext): PythonTestsApi {
-  const log = vscode.window.createOutputChannel('Python Tests (zero config)', { log: true });
+  const log = vscode.window.createOutputChannel('Python Tests (zero conf)', { log: true });
   // Report and selection files: the extension's own storage, never the projects.
   const workDir = context.globalStorageUri.scheme === 'file'
     ? path.join(context.globalStorageUri.fsPath, 'reports')
-    : path.join(os.tmpdir(), 'python-tests-zero-config');
+    : path.join(os.tmpdir(), 'python-tests-zero-conf');
   void removeStaleFiles(workDir, DAY_MS);
   const python = new PythonExtension((line) => log.info(line));
   const tests = new PythonTests(

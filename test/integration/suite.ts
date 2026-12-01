@@ -552,7 +552,7 @@ function acceptanceChecks(env: Env, statusBefore: Map<string, string>): Check[] 
 }
 
 export async function run(): Promise<void> {
-  const extension = vscode.extensions.all.find((e) => e.packageJSON.name === 'python-tests-zero-config') as
+  const extension = vscode.extensions.all.find((e) => e.packageJSON.name === 'python-tests-zero-conf') as
     | vscode.Extension<PythonTestsApi>
     | undefined;
   assert.ok(extension, 'extension not loaded');

@@ -19,7 +19,7 @@ vérifié dans un vrai VS Code piloté par `npm run test:integration`.
 - `TestRun.appendOutput` attend des fins de ligne `\r\n` : la sortie est convertie.
 - `TestRun.token` est annulé par le bouton Stop de VS Code, en plus du jeton passé au gestionnaire.
 - **Le contrôleur de l'extension Python s'appelle aussi « Python Tests »** : celui-ci s'appelle
-  « Python Tests (zero config) », sinon les deux groupes se confondent quand un dossier est confié à
+  « Python Tests (zero conf) », sinon les deux groupes se confondent quand un dossier est confié à
   l'extension Python.
 
 ## Clic droit → Run Tests dans l'explorateur : déjà fourni par VS Code

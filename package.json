@@ -1,6 +1,6 @@
 {
-  "name": "python-tests-zero-config",
-  "displayName": "Python Tests, Zero Config (PyCharm style)",
+  "name": "python-tests-zero-conf",
+  "displayName": "Python Tests, Zero Conf (PyCharm style)",
   "description": "Finds and runs the pytest and unittest tests of every folder of the workspace, like PyCharm: no setting to write, no file written in the projects.",
   "version": "0.1.0",
   "publisher": "ThongvanAlexis",
@@ -38,7 +38,7 @@
       }
     ],
     "configuration": {
-      "title": "Python Tests (zero config)",
+      "title": "Python Tests (zero conf)",
       "properties": {
         "pythonTestsZeroConfig.framework": {
           "type": "string",
@@ -67,8 +67,8 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "check": "npm run typecheck && npm run test",
-    "package": "npm run check && node esbuild.mjs --production && vsce package --no-dependencies --skip-license --out python-tests-zero-config.vsix",
-    "install-local": "npm run package && code --install-extension python-tests-zero-config.vsix --force",
+    "package": "npm run check && node esbuild.mjs --production && vsce package --no-dependencies --skip-license --out python-tests-zero-conf.vsix",
+    "install-local": "npm run package && code --install-extension python-tests-zero-conf.vsix --force",
     "test:integration": "node esbuild.mjs && node esbuild.mjs --tests && node dist-test/runTest.js"
   },
   "devDependencies": {
